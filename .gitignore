@@ -1,0 +1,97 @@
+#############################################
+# Flutter / Dart
+#############################################
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+/build/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# Flutter Plugins auto-generated
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Coverage
+coverage/
+
+#############################################
+# Firebase (MUY IMPORTANTE)
+#############################################
+
+# Android Firebase config
+android/app/google-services.json
+
+# iOS Firebase config
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
+
+# Web Firebase hosting default folder
+build/web/*
+firebase-debug.log
+
+# Firebase CLI cache
+.firebase/
+.firebaserc
+
+# Firebase Emulator
+firebase.json
+database.rules.json
+firestore.rules
+firestore.indexes.json
+storage.rules
+
+# Solo excluye estas si NO quieres subir tus reglas
+# Si quieres versionar reglas, comenta estas líneas.
+
+#############################################
+# Seguridad / Credenciales
+#############################################
+
+# Llaves privadas, certificados y keystores
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+*.crt
+
+# Archivos de configuración sensibles
+.env
+.env.*
+*.secret
+*.credentials
+*.token
+*.cfg
+
+# Archivos generados con API keys
+lib/secret.dart
+lib/firebase_options.dart  # Opcional, ver explicación abajo
+
+#############################################
+# IDE / Editors
+#############################################
+
+# Android Studio / IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+#############################################
+# Otros temporales
+#############################################
+*.log
+*.tmp
+*.swp
+*.lock
